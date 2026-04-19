@@ -1,0 +1,110 @@
+@font-face {
+    font-family: "HawthornC";
+    src: url("fonts/HawthornC.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: "English Rose";
+    src: url("fonts/English Rose.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Cloister Antiqua";
+    src: url("fonts/Cloister Antiqua.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+article {
+    font-family: "Cloister Antiqua", serif;
+    column-count: 3;
+    column-gap: 24px;
+    column-rule: 2px solid #444;
+    line-height: 1;
+    text-align: justify;
+}
+body {
+    background: #444;
+    color: #333;
+}
+.page {
+    position: relative;
+    background-image: url("images/back_v2.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+}
+h1 {
+    font-family: "English Rose", serif;
+    font-size: 100px;
+    letter-spacing: 15px;
+    font-weight: lighter;
+    }
+h2 {
+    font-family: "HawthornC", serif;
+    letter-spacing: 4px;
+}
+h3 {
+    line-height: 0.5px;
+}
+hr {
+    border: none;
+    height: 0;
+    border-top: 2px solid #333;
+    border-bottom: 1px solid #999;
+}
+.row {
+    display: flex;
+    justify-content: space-between;
+}
+.a1 {
+    font-size: 50px;
+}
+.a2 {
+    padding-bottom: 15px;
+}
+header {
+    position: relative;
+    line-height: 0.2;
+    text-align: center;
+}
+.intro {
+    font-weight: bold;
+    font-family: "Cloister Antiqua", serif;
+    font-size: 20px;
+    text-align: justify;
+    letter-spacing: 1px;
+}
+.in-column {
+  width: 100%;
+  display: block;
+  margin: 10px 0;
+  break-inside: avoid;
+}
+
+.top-left {
+    top: -15px;
+    position: absolute;
+    max-width: 150px;
+}
+.top-right {
+    position: absolute;
+    right: 0;
+    top: 40px;
+    font-family: "Cloister Antiqua", serif;
+    font-size: 10px;
+    font-weight: bold;
+    width: 150px;
+    letter-spacing: 0.5px;
+    line-height: 1;
+}
+table {
+    border-collapse: collapse;
+}
+th, td {
+    border: 2px solid #333;
+    border-style: dotted;
+}
